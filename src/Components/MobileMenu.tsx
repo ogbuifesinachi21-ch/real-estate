@@ -1,5 +1,5 @@
 import { ChevronDown, X } from 'lucide-react';
-import React, { useState } from 'react'
+import { useState } from 'react'
 
 type MobileMenuProps = {
   isOpen: boolean;

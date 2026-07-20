@@ -15,7 +15,7 @@ import ForgetPassword from '../Auth/ForgetPassword'
 import ResetPassword from '../Auth/ResetPassword'
 import PasswordSuccess from '../Auth/PasswordSuccess'
 import DashBoard from '../Components/DashBoard'
-import ProtectedRoute from '../Auth/ProtectedRoute'
+//import ProtectedRoute from '../Auth/ProtectedRoute'
 
 
 function AppRoutes() {

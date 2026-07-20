@@ -1,8 +1,8 @@
 //import React from 'react'
 import useEmblaCarousel from 'embla-carousel-react'
-import mainImage from '../assets/Main Image.png'
-import pollock from '../assets/sean-pollock.jpg'
-import webaliser from '../assets/webaliser.jpg'
+//import mainImage from '../assets/Main Image.png'
+//import pollock from '../assets/sean-pollock.jpg'
+//import webaliser from '../assets/webaliser.jpg'
 
 function HeroImage() {
    const [emblaRef, emblaApi] = useEmblaCarousel()

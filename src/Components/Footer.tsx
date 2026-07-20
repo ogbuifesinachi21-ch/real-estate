@@ -1,12 +1,12 @@
 //import React from 'react'
 import { useState } from 'react';
 import Container0 from '../assets/Container 0.png'
-import { Building } from 'lucide-react';
+//import { Building } from 'lucide-react';
 
-type FooterProps = {
-  title: string;
-  links: { label: string; href: string }[];
-}
+//type FooterProps = {
+  //title: //string;
+ // links: //{ label: //string; href: string }[];
+//}
 
 function Footer() {
 const [email, setEmail] = useState("");

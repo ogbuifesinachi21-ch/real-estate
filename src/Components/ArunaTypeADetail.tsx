@@ -1,7 +1,7 @@
-import React, { useState } from 'react'
+import  { useState } from 'react'
 import { 
-  MapPin, Building2, BedDouble, Bath, Car, Layers, Calendar, Rotate3d, 
-  Share, ChevronDown, ChevronUp, ChevronLeft, ChevronRight, Play,
+  MapPin, Building2, BedDouble, Bath, Layers, Calendar, 
+  Share, Play,
   EllipsisVertical
 } from "lucide-react";
 import map from '../assets/Map Container.png'

@@ -1,8 +1,8 @@
-import React, { useState } from 'react'
+import { useState } from 'react'
 import ImageContainer from '../assets/Image Container.png'
-import mainimage from '../assets/Main Image.png'
-import { ArrowLeft, ArrowRight, Bed, ChevronLeft, ChevronRight, MapPin, Sparkles, Users } from 'lucide-react'
-import useEmblaCarousel from 'embla-carousel-react'
+//import mainimage from '../assets/Main Image.png'
+import { ArrowLeft, ArrowRight, Bed, MapPin, Sparkles, Users } from 'lucide-react'
+//import useEmblaCarousel from 'embla-carousel-react'
 
 function Communities() {
     const [current, setCurrent] = useState(0);

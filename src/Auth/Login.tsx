@@ -1,9 +1,9 @@
-import React, { useEffect } from 'react'
+//import React, from 'react'
 import { useState } from "react";
-import { Eye, EyeOff } from "lucide-react";
+//import { Eye, EyeOff } from "lucide-react";
 import imagecontainer from '../assets/Image Container.png';
-import container from '../assets/Container 0.png'
-import { Link, Navigate, useNavigate } from 'react-router-dom';
+//import container from '../assets/Container 0.png'
+import { useNavigate } from 'react-router-dom';
 
  function Login() {
  const [email, setEmail] = useState("");

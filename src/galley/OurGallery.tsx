@@ -1,4 +1,4 @@
-import React, { useState } from 'react'
+import { useState } from 'react'
 import image1 from '../assets/Image (1).png'
 import image2 from '../assets/Image (2).png'
 import image3 from '../assets/Image (3).png'

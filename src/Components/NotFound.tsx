@@ -1,5 +1,5 @@
 //import React from 'react'
-import { ArrowLeft, Home } from "lucide-react";
+import { ArrowLeft, } from "lucide-react";
 import visual from '../assets/Visual Container.png'
 
 

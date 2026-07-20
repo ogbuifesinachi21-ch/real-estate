@@ -1,11 +1,11 @@
 import { useState } from "react";
-import ProtectedRoute from '../Auth/ProtectedRoute'
+//import ProtectedRoute from '../Auth/ProtectedRoute'
 import {
   LayoutDashboard, ClipboardList, Building2, Edit, Upload, Settings, LogOut,
   Search, Bell, TrendingUp, TrendingDown, Phone, Mail, MoreVertical, X,
   Filter, ChevronLeft, ChevronRight, Check, Plus
 } from "lucide-react";
-import { Navigate, useNavigate } from "react-router-dom";
+import { useNavigate } from "react-router-dom";
 
 type AmenityState = { indoor: string[]; outdoor: string[]; safety: string[] };
 type TourRequest = { id: string; name: string; email: string; phone: string; cluster: string; type: string; unit: string; date: string; time: string; status: string; notes: string };

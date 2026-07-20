@@ -1,5 +1,5 @@
 import { ChevronLeft, ChevronRight } from 'lucide-react';
-import React, { useRef} from 'react';
+import  { useRef} from 'react';
 import card from '../assets/Card.png'
 import card1 from '../assets/Card 1.png'
 import card2 from '../assets/Card 2.png'

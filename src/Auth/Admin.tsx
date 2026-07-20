@@ -1,6 +1,6 @@
 //import React from 'react'
 import { useState } from "react";
-import { Plus, Search, ChevronLeft, ChevronRight, X } from "lucide-react";
+import { Plus, ChevronLeft, ChevronRight, X } from "lucide-react";
 
 const steps = ["Basic Info", "Images", "Amenities", "Pricing", "Review"];
 
