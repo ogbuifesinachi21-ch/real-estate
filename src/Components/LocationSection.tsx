@@ -1,5 +1,5 @@
 import { GraduationCap, Hospital, MapPin, ShoppingBag, Train } from 'lucide-react';
-import React from 'react'
+//import React from 'react'
 import mapcontainer from '../assets/Map Container.png'
 
 type NearbyPlace = {

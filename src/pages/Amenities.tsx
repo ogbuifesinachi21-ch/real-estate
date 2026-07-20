@@ -1,4 +1,4 @@
-import React from 'react'
+//import React from 'react'
 import FacilitiesDesign from '../amenities/FacilitiesDesign'
 import GeneralFacility from '../amenities/GeneralFacility'
 import ExclusiveFacility from '../amenities/ExclusiveFacility'

@@ -1,5 +1,5 @@
 import { Check } from 'lucide-react'
-import React from 'react'
+//import React from 'react'
 import { Link } from 'react-router-dom'
 
 function PasswordSuccess() {

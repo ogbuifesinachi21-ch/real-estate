@@ -1,4 +1,4 @@
-import React from 'react'
+//import React from 'react'
 import NavBar from '../Components/NavBar'
 import Winner from '../home/Winner'
 import HeroImage from '../home/HeroImage'

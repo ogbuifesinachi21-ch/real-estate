@@ -1,4 +1,4 @@
-import React from 'react'
+//import React from 'react'
 import ArunaResidence from '../Components/ArunaResidence'
 import HomeTypes from '../Components/HomeTypes'
 import Reasons from '../Components/Reasons'

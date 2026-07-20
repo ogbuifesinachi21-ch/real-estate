@@ -1,4 +1,4 @@
-import React from 'react'
+//import React from 'react'
 import useEmblaCarousel from 'embla-carousel-react'
 import mainImage from '../assets/Main Image.png'
 import pollock from '../assets/sean-pollock.jpg'

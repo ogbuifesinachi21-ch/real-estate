@@ -1,4 +1,4 @@
-import React from 'react'
+//import React from 'react'
 import { MapPin, Building2, BedDouble, Bath, Car, Layers, Calendar, Rotate3d, ChevronLeft, ChevronRight } from "lucide-react";
 import { useState } from 'react';
 import image11 from '../assets/Image 11.png'

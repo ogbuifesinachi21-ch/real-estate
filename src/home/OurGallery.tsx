@@ -1,4 +1,4 @@
-import React from 'react'
+// import React from 'react'
 import gallerycard from '../assets/Gallery Card.png'
 import gallerycard1 from '../assets/Gallery Card 1.png'
 import gallerycard2 from '../assets/Galery Card 2.png'

@@ -1,4 +1,4 @@
-import React from 'react'
+//import React from 'react'
 import { useState } from "react";
 import { X } from "lucide-react";
 import hero from '../assets/Hero Image.png'

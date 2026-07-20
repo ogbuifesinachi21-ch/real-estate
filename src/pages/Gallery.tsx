@@ -1,4 +1,4 @@
-import React from 'react'
+//import React from 'react'
 import OurGallery from '../galley/OurGallery'
 import Faqs from '../galley/Faqs'
 

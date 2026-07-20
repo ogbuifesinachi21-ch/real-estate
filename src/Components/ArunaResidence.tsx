@@ -1,4 +1,4 @@
-import React from 'react'
+//import React from 'react'
 import { BedDouble, DoorOpen, Square, Home, Wind, Zap, ChevronRight } from "lucide-react";
 import Imagecontainer from '../assets/Image Container.png'
 import aruna from '../assets/aruna.png'

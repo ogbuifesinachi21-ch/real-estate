@@ -1,4 +1,4 @@
-import React from 'react'
+//import React from 'react'
 import group from '../assets/Group.png'
 
 function LivinSpace() {

@@ -1,5 +1,5 @@
 import { ArrowUpRight } from 'lucide-react'
-import React from 'react'
+//import React from 'react'
 
 type Reason = {
   id: number;
