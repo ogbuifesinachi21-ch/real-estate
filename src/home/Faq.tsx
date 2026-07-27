@@ -1,14 +1,7 @@
 import { Minus, Plus } from 'lucide-react';
-import React, { useState } from 'react'
+import { useState } from 'react'
 
 
-type askedQuesionProps = {
-    id: number;
-    question: string;
-    answer: React.ReactNode;
-    num: number;
-    quest: string;
-};
 
 function Faq() {
     let askedQuestion = [

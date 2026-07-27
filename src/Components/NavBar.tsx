@@ -66,7 +66,7 @@ function NavBar() {
     const [hoverBranch, setHoverBranch] = useState<Branch>(branches[2]); // default Aruna like screenshot
     const navigate = useNavigate();
     const [isOpen, setIsOpen] = useState(false);
-const [isPropOpen, setIsPropOpen] = useState(false);
+//const [isPropOpen, setIsPropOpen] = useState(false);
 
     const [isTourOpen, setIsTourOpen] = useState(false);
 
@@ -110,7 +110,7 @@ const [isPropOpen, setIsPropOpen] = useState(false);
 
                     {/* THE DROPDOWN CARD - EXACTLY LIKE YOUR SCREENSHOT */}
                     {isPropertiesOpen && (
-                        <div className="absolute top-10 left-0 bg-white shadow-2xl rounded-lg border w-[720px] flex p-4 gap-4 z-50">
+                        <div className="absolute top-10 left-0 bg-white shadow-2xl rounded-lg border w-180 flex p-4 gap-4 z-50">
 
                             {/* LEFT: Branch List */}
                             <ul className="w-52 border-r pr-4">

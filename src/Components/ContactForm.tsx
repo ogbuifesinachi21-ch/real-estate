@@ -1,5 +1,5 @@
 //import React from 'react'
-import { useState } from "react";
+//import { useState } from "react";
 import { X } from "lucide-react";
 import hero from '../assets/Hero Image.png'
 
@@ -9,7 +9,7 @@ interface ContactModalProps {
 }
 
 function ContactForm({ isOpen, onClose }: ContactModalProps) {
-    const [form, setForm] = useState({ name: "", email: "", phone: "", message: "" });
+    //const [form, setForm] = useState({ name: "", email: "", phone: "", message: "" });
 
     if (!isOpen) return null;
 

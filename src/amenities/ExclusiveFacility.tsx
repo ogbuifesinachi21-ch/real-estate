@@ -85,9 +85,7 @@ const clusters: Cluster[] = [
     setOpenItem(openItem === id ? "" : id);
   };
 
-  const activeFacility = clusters
-    .flatMap(c => c.facilities)
-    .find(f => f.id === openItem);
+  
   return (
     <section className="w-full bg-white py-16 px-4 md:px-12">
       <div className="max-w-7xl mx-auto">
