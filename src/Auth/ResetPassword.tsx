@@ -7,10 +7,11 @@ import { useNavigate } from "react-router-dom";
 const fakeUpdatePassword = (password: string) => {
   return new Promise<string>((resolve) => {
     setTimeout(() => {
+      console.log(password) // <-- now we "use" it
       resolve("Password updated successfully")
     }, 1000)
   })
-} 
+}
 
 function ResetPassword() {
      const [password, setPassword] = useState("");
